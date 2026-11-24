@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f8fa" />
+    <meta
+      name="description"
+      content="Compare your Instagram followers and following exports privately. Your files stay in your browser."
+    />
+    <title>Follower Checker — private Instagram comparison</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./dist/main.js"></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Follower Checker home">
+          <span class="brand-mark" aria-hidden="true">◎</span>
+          <span>Instagram</span>
+        </a>
+        <span class="privacy-pill"><span aria-hidden="true">⌑</span> On-device</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">A private Instagram tool</p>
+        <h1 id="page-title">Know who follows you back.</h1>
+        <p class="intro-copy">
+          Compare your Instagram export files in seconds. Your data never leaves this browser.
+        </p>
+      </section>
+
+      <section class="upload-grid" aria-label="Upload Instagram export files">
+        <article class="upload-card" data-upload-card="followers">
+          <div class="upload-prompt">
+            <span class="upload-icon" aria-hidden="true">↑</span>
+            <h2>Followers</h2>
+            <p>The accounts that follow you.</p>
+            <button class="button button-secondary choose-file" type="button">Choose HTML file</button>
+            <input class="file-input" type="file" accept=".html,.htm,text/html" hidden />
+            <span class="file-help">.html or .htm, up to 10 MB</span>
+            <p class="file-error" role="alert" hidden></p>
+          </div>
+          <div class="upload-success" hidden>
+            <span class="upload-icon success-icon" aria-hidden="true">✓</span>
+            <h2 class="selected-name"></h2>
+            <p class="selected-size"></p>
+            <p class="parsed-count" role="status" aria-live="polite"></p>
+            <button class="button button-quiet remove-file" type="button">Remove file</button>
+          </div>
+        </article>
+
+        <article class="upload-card" data-upload-card="following">
+          <div class="upload-prompt">
+            <span class="upload-icon" aria-hidden="true">↑</span>
+            <h2>Following</h2>
+            <p>The accounts you follow.</p>
+            <button class="button button-secondary choose-file" type="button">Choose HTML file</button>
+            <input class="file-input" type="file" accept=".html,.htm,text/html" hidden />
+            <span class="file-help">.html or .htm, up to 10 MB</span>
+            <p class="file-error" role="alert" hidden></p>
+          </div>
+          <div class="upload-success" hidden>
+            <span class="upload-icon success-icon" aria-hidden="true">✓</span>
+            <h2 class="selected-name"></h2>
+            <p class="selected-size"></p>
+            <p class="parsed-count" role="status" aria-live="polite"></p>
+            <button class="button button-quiet remove-file" type="button">Remove file</button>
+          </div>
+        </article>
+      </section>
+
+      <div class="compare-area">
+        <button class="button button-primary compare-button" type="button" disabled>
+          Compare lists <span aria-hidden="true">→</span>
+        </button>
+        <p class="compare-hint" aria-live="polite">Choose both HTML files to get started.</p>
+      </div>
+
+      <section class="results" aria-live="polite" hidden>
+        <div class="results-heading">
+          <p class="eyebrow">Your results</p>
+          <h2>Your Instagram circle</h2>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span class="stat-icon" aria-hidden="true">↔</span>
+            <div><p>Mutual</p><strong data-count="mutual">0</strong></div>
+            <small>You follow each other</small>
+          </article>
+          <article class="stat-card stat-featured">
+            <span class="stat-icon" aria-hidden="true">−</span>
+            <div><p>Not following back</p><strong data-count="notFollowingBack">0</strong></div>
+            <small>You follow them</small>
+          </article>
+          <article class="stat-card">
+            <span class="stat-icon" aria-hidden="true">+</span>
+            <div><p>Not followed by</p><strong data-count="notFollowedBy">0</strong></div>
+            <small>They follow you</small>
+          </article>
+        </div>
+        <div class="list-heading">
+          <div>
+            <h3>Not following you back</h3>
+            <p>Accounts you follow that do not follow you.</p>
+          </div>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Search usernames</span>
+            <input class="search-input" type="search" placeholder="Search usernames" autocomplete="off" />
+          </label>
+        </div>
+        <div class="user-list" aria-label="Accounts that do not follow you back"></div>
+      </section>
+
+      <footer class="footer">
+        <p><span aria-hidden="true">⌑</span> Private by design. Files are read locally and never uploaded.</p>
+      </footer>
+    </main>
+  </body>
+</html>
