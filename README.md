@@ -1,10 +1,10 @@
 # Fullstack Developer
 
-<!-- TODO: Add your name. -->
+<!-- Adil. -->
 
-I build websites, interactive browser tools, and games with a focus on clear, responsive interfaces. This portfolio includes commercial projects and small frontend applications.
+I build websites, interactive browser tools, and small games with a focus on clear, responsive interfaces. This portfolio includes commercial projects and small frontend applications.
 
-**Core stack:** HTML · CSS · JavaScript · TypeScript · SCSS · React · Next.js
+**Core stack:** HTML · CSS · JavaScript · TypeScript · SCSS · React · Next.js · PostgreSql
 
 ---
 
@@ -32,7 +32,7 @@ A commercial website for Kancelaria Hasso. <!-- TODO: Add verified details about
 
 A platform for an English school. <!-- TODO: Add verified details about its purpose and features. -->
 
-**Stack:** React · CSS · Hooks · Node.js · MongoDB
+**Stack:** React · CSS modules · Hooks · Node.js · PostgreSql · Docker · Vite
 
 <!-- TODO: Verify the i18n technology name; the current README lists "i18 react". -->
 
@@ -47,7 +47,7 @@ A platform for an English school. <!-- TODO: Add verified details about its purp
 
 A school project demo. <!-- TODO: Add verified details about its purpose and features. -->
 
-**Stack:** React · Redux · SCSS · CSS Modules · Hooks
+**Stack:** React · Redux · SCSS · CSS Modules · Hooks 
 
 [Source](https://github.com/Adil240199/Works)
 
@@ -164,15 +164,8 @@ A trip-planning landing page with planning steps, destinations, and travel stori
 
 **Backend:** Node.js
 
-**Database:** MongoDB
+**Database:** PostgreSql
 
 **Tools:** Sass · GitHub Pages
 
----
 
-## Approach
-
-- Build focused, browser-based applications and landing pages.
-- Keep projects as independent static pages with lightweight, project-specific tooling.
-- Keep follower-export parsing and comparison local to the browser.
-- Use small, project-specific toolchains: Sass for Coffee House and TypeScript for the checker.
