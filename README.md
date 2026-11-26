@@ -14,7 +14,7 @@ I build websites, interactive browser tools, and games with a focus on clear, re
 
 <!-- TODO: Replace with project screenshot → assets/screenshots/kancelaria-hasso.png -->
 <p align="center">
-  <img src="assets/placeholder.svg" alt="Kancelaria Hasso website screenshot" width="100%">
+  <img src="assets/Kancelaria Hasso Website.jpg" alt="Kancelaria Hasso website screenshot" width="100%">
 </p>
 
 A commercial website for Kancelaria Hasso. <!-- TODO: Add verified details about its purpose and features. -->
@@ -27,7 +27,7 @@ A commercial website for Kancelaria Hasso. <!-- TODO: Add verified details about
 
 <!-- TODO: Replace with project screenshot → assets/screenshots/english-school-platform.png -->
 <p align="center">
-  <img src="assets/placeholder.svg" alt="English School Platform screenshot" width="100%">
+  <img src="assets/School-lms.png" alt="English School Platform screenshot" width="100%">
 </p>
 
 A platform for an English school. <!-- TODO: Add verified details about its purpose and features. -->
@@ -42,7 +42,7 @@ A platform for an English school. <!-- TODO: Add verified details about its purp
 
 <!-- TODO: Replace with project screenshot → assets/screenshots/demo-school-project.png -->
 <p align="center">
-  <img src="assets/placeholder.svg" alt="Demo School Project screenshot" width="100%">
+  <img src="assets/demo-school.png" alt="Demo School Project screenshot" width="100%">
 </p>
 
 A school project demo. <!-- TODO: Add verified details about its purpose and features. -->
@@ -57,7 +57,7 @@ A school project demo. <!-- TODO: Add verified details about its purpose and fea
 
 <!-- TODO: Replace with project screenshot → assets/screenshots/instagram-followers-checker.png -->
 <p align="center">
-  <img src="assets/placeholder.svg" alt="Instagram Followers Checker screenshot" width="100%">
+  <img src="assets/insta-check.png" alt="Instagram Followers Checker screenshot" width="100%">
 </p>
 
 Compare Instagram follower and following exports locally, then find accounts that do not follow back.
@@ -72,7 +72,7 @@ Compare Instagram follower and following exports locally, then find accounts tha
 
 <!-- TODO: Replace with project screenshot → assets/screenshots/coffee-house.png -->
 <p align="center">
-  <img src="assets/placeholder.svg" alt="Coffee House screenshot" width="100%">
+  <img src="assets/Coffee-shop.png" alt="Coffee House screenshot" width="100%">
 </p>
 
 A coffee-house landing page with a separate menu page.
@@ -87,7 +87,7 @@ A coffee-house landing page with a separate menu page.
 
 <!-- TODO: Replace with project screenshot → assets/screenshots/hangman.png -->
 <p align="center">
-  <img src="assets/placeholder.svg" alt="Hangman game screenshot" width="100%">
+  <img src="assets/hangman.png" alt="Hangman game screenshot" width="100%">
 </p>
 
 A word-guessing game with keyboard and on-screen letter input.
@@ -102,7 +102,7 @@ A word-guessing game with keyboard and on-screen letter input.
 
 <!-- TODO: Replace with project screenshot → assets/screenshots/momentum.png -->
 <p align="center">
-  <img src="assets/placeholder.svg" alt="Momentum app screenshot" width="100%">
+  <img src="assets/Momentum.png" alt="Momentum app screenshot" width="100%">
 </p>
 
 A personal start page with a clock, weather, rotating backgrounds, and a to-do list.
@@ -117,7 +117,7 @@ A personal start page with a clock, weather, rotating backgrounds, and a to-do l
 
 <!-- TODO: Replace with project screenshot → assets/screenshots/nonograms.png -->
 <p align="center">
-  <img src="assets/placeholder.svg" alt="Nonograms game screenshot" width="100%">
+  <img src="assets/nonograms.png" alt="Nonograms game screenshot" width="100%">
 </p>
 
 A logic puzzle game with clue rows, an interactive grid, and a timer.
@@ -132,7 +132,7 @@ A logic puzzle game with clue rows, an interactive grid, and a timer.
 
 <!-- TODO: Replace with project screenshot → assets/screenshots/online-zoo.png -->
 <p align="center">
-  <img src="assets/placeholder.svg" alt="Online Zoo website screenshot" width="100%">
+  <img src="assets/zoo.png" alt="Online Zoo website screenshot" width="100%">
 </p>
 
 An animal-focused website with main and donation pages.
@@ -147,7 +147,7 @@ An animal-focused website with main and donation pages.
 
 <!-- TODO: Replace with project screenshot → assets/screenshots/travel.png -->
 <p align="center">
-  <img src="assets/placeholder.svg" alt="Travel landing page screenshot" width="100%">
+  <img src="assets/travel.png" alt="Travel landing page screenshot" width="100%">
 </p>
 
 A trip-planning landing page with planning steps, destinations, and travel stories.
